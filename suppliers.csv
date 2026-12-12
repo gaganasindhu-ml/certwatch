@@ -1,0 +1,13 @@
+supplier_id,supplier_name,tier,country,category,on_approved_list,last_audit_date
+SUP-001,Apex Precision Components,Tier 1,India,Machined parts,yes,2025-11-04
+SUP-002,Bharat Fastener Works,Tier 1,India,Fasteners,yes,2025-06-18
+SUP-003,Shenzhen Yuanhe Electronics,Tier 1,China,PCB assemblies,yes,2025-09-22
+SUP-004,Mekong Plastics JSC,Tier 2,Vietnam,Injection moulding,yes,2025-08-07
+SUP-005,Rheinland Guss GmbH,Tier 1,Germany,Castings,yes,2025-10-15
+SUP-006,Deccan Wire & Cable,Tier 2,India,Wiring harness,yes,2025-05-29
+SUP-007,Kunshan SurfaceTech,Tier 2,China,Surface treatment,yes,2025-07-12
+SUP-008,Coimbatore Rubber Co,Tier 1,India,Rubber seals,yes,2025-12-02
+SUP-009,Hanoi Tooling Ltd,Tier 2,Vietnam,Tooling,yes,2025-04-24
+SUP-010,Sundar Metal Finishers,Tier 2,India,Plating,yes,2025-03-11
+SUP-011,Pune Bearing Systems,Tier 1,India,Bearings,yes,2025-11-20
+SUP-012,Guangzhou PackRight,Tier 2,China,Packaging,yes,2025-09-05

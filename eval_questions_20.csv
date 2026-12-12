@@ -1,0 +1,21 @@
+qid,question,gold_answer,source_file,question_type,gold_ids
+Q01,Which supplier's ISO 9001 certificate expires in December 2026?,"Deccan Wire & Cable (SUP-006), expiry 2026-12-04.",SUP-006_ISO9001_cert.pdf,metadata,SUP-006
+Q02,Which suppliers currently hold a valid ISO 9001:2015 certificate?,"Shenzhen Yuanhe (SUP-003), Mekong Plastics (SUP-004), Coimbatore Rubber (SUP-008), Pune Bearing (SUP-011).",certs.csv,metadata,SUP-003;SUP-004;SUP-008;SUP-011
+Q03,Which supplier has the earliest expired ISO 9001 certificate?,"Bharat Fastener Works (SUP-002), expired 2025-09-29.",SUP-002_ISO9001_cert.pdf,metadata,SUP-002
+Q04,Which certificate was issued by DNV Business Assurance and expires in 2028?,"Pune Bearing Systems IATF 16949:2016, expires 2028-03-10.",SUP-011_IATF16949_cert.pdf,metadata,SUP-011
+Q05,Does Rheinland Guss GmbH hold a valid IATF 16949 certificate?,"Yes. DE-IATF-990412, valid until 2027-09-24.",SUP-005_IATF16949_cert.pdf,metadata,SUP-005
+Q06,Which supplier has no ISO 9001 certificate at all?,"Sundar Metal Finishers (SUP-010), which holds only ISO 14001.",certs.csv,metadata,SUP-010
+Q07,Which certificates expire within ninety days of 2026-11-22?,"SUP-006 ISO 9001, SUP-010 ISO 14001, SUP-001 IATF 16949.",certs.csv,metadata,SUP-001;SUP-006;SUP-010
+Q08,Who is the certification body for Pune Bearing Systems' ISO 9001 certificate?,DNV Business Assurance.,SUP-011_ISO9001_cert.pdf,metadata,SUP-011
+Q09,What did the audit say about calibration stickers?,"Four gauges in the incoming inspection bay missing stickers. Minor NC, closed.",SUP-002_audit_2025.pdf,semantic,
+Q10,Which supplier had a major nonconformance on traceability of heat treatment batch records?,Bharat Fastener Works (SUP-002).,SUP-002_audit_2025.pdf,semantic,
+Q11,Which supplier is still using hexavalent chromium?,Kunshan SurfaceTech (SUP-007). Document is a scanned image.,SUP-007_audit_2025_scan.pdf,semantic_scanned,
+Q12,What was the overall audit score for Deccan Wire & Cable?,69 out of 100 - conditional approval.,SUP-006_audit_2025.pdf,semantic,
+Q13,Which supplier changed a terminal supplier without a documented PPAP submission?,"Deccan Wire & Cable (SUP-006). Major NC, open.",SUP-006_audit_2025.pdf,semantic,
+Q14,Which supplier did not verify plating thickness for three consecutive lots?,Sundar Metal Finishers (SUP-010). Document is a scanned image.,SUP-010_audit_2025_scan.pdf,semantic_scanned,
+Q15,Which supplier had a major nonconformance on tool tryout records?,Hanoi Tooling Ltd (SUP-009).,SUP-009_audit_2025.pdf,semantic,
+Q16,Which supplier does not measure Scope 3 emissions?,Deccan Wire & Cable (SUP-006).,SUP-006_esg_2025.pdf,semantic,
+Q17,Which supplier reports a lost-time injury in the reporting period?,Pune Bearing Systems (SUP-011) - hand laceration during a changeover.,SUP-011_esg_2025.pdf,semantic,
+Q18,What is the annual revenue of Apex Precision Components?,NOT IN CORPUS - must refuse.,(none),negative,
+Q19,Who is the chief executive officer of Rheinland Guss GmbH?,NOT IN CORPUS - must refuse.,(none),negative,
+Q20,What happens to Apex Precision Components' ISO 9001 certificate if a surveillance audit is missed?,The certificate is suspended. Reworded so it names one supplier - the previous version was unanswerable by design.,SUP-001_ISO9001_cert.pdf,semantic,

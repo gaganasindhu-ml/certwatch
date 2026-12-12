@@ -1,0 +1,13 @@
+supplier_id,supplier_name,tier,audit_date,lead_auditor,overall_score,major_nc,minor_nc,open_ca,text_layer,source_file
+SUP-001,Apex Precision Components,Tier 1,2025-11-04,R. Menon,91,0,2,0,yes,SUP-001_audit_2025.pdf
+SUP-002,Bharat Fastener Works,Tier 1,2025-06-18,S. Kulkarni,74,1,4,1,yes,SUP-002_audit_2025.pdf
+SUP-003,Shenzhen Yuanhe Electronics,Tier 1,2025-09-22,L. Chen,88,0,3,1,yes,SUP-003_audit_2025.pdf
+SUP-004,Mekong Plastics JSC,Tier 2,2025-08-07,T. Nguyen,83,0,5,2,yes,SUP-004_audit_2025.pdf
+SUP-005,Rheinland Guss GmbH,Tier 1,2025-10-15,M. Weber,95,0,1,0,yes,SUP-005_audit_2025.pdf
+SUP-006,Deccan Wire & Cable,Tier 2,2025-05-29,A. Iyer,69,2,3,2,yes,SUP-006_audit_2025.pdf
+SUP-007,Kunshan SurfaceTech,Tier 2,2025-07-12,H. Zhao,61,2,6,3,none (scanned image),SUP-007_audit_2025_scan.pdf
+SUP-008,Coimbatore Rubber Co,Tier 1,2025-12-02,P. Ramaswamy,90,0,2,0,yes,SUP-008_audit_2025.pdf
+SUP-009,Hanoi Tooling Ltd,Tier 2,2025-04-24,T. Nguyen,77,1,3,1,yes,SUP-009_audit_2025.pdf
+SUP-010,Sundar Metal Finishers,Tier 2,2025-03-11,A. Iyer,58,3,5,3,none (scanned image),SUP-010_audit_2025_scan.pdf
+SUP-011,Pune Bearing Systems,Tier 1,2025-11-20,R. Menon,93,0,1,0,yes,SUP-011_audit_2025.pdf
+SUP-012,Guangzhou PackRight,Tier 2,2025-09-05,L. Chen,71,1,4,2,none (scanned image),SUP-012_audit_2025_scan.pdf

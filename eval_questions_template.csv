@@ -1,0 +1,9 @@
+question,gold_answer,source_file,question_type
+Which Tier 1 suppliers currently hold a valid ISO 9001:2015 certificate?,"Apex Precision Components, Shenzhen Yuanhe Electronics, Mekong Plastics JSC, Coimbatore Rubber Co, Pune Bearing Systems. Bharat Fastener Works and Rheinland Guss are expired.",certs.csv,metadata_filter
+Which suppliers have a certificate that expires within the next 90 days?,"Deccan Wire & Cable (ISO 9001, 2026-12-04).",certs.csv,metadata_filter
+Which supplier had a major nonconformance on traceability of heat treatment batch records?,"Bharat Fastener Works (SUP-002), audit 2025-06-18.",SUP-002_audit_2025.pdf,semantic
+Which supplier still uses hexavalent chromium despite a phase-out commitment?,"Kunshan SurfaceTech (SUP-007). This document is a scanned image, so it tests OCR handling.",SUP-007_audit_2025_scan.pdf,semantic_scanned
+Which suppliers have three or more open corrective actions?,Kunshan SurfaceTech (3) and Sundar Metal Finishers (3).,audits.csv,metadata_filter
+What did the audit say about ESD control at Shenzhen Yuanhe Electronics?,A gap of eleven days in the ESD wrist strap testing log in September 2025.,SUP-003_audit_2025.pdf,semantic
+Which supplier does not measure Scope 3 emissions?,Deccan Wire & Cable (SUP-006).,SUP-006_esg_2025.pdf,semantic
+What is the annual revenue of Apex Precision Components?,"Not stated in the corpus - the system should refuse, not guess.",(none),negative

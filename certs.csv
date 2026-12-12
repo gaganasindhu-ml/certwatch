@@ -1,0 +1,19 @@
+supplier_id,supplier_name,tier,country,cert_type,cert_number,issuer,issue_date,expiry_date,status,days_to_expiry,source_file
+SUP-001,Apex Precision Components,Tier 1,India,ISO 9001:2015,IN-9001-448210,TUV Rheinland India,2023-08-21,2026-08-20,EXPIRED,-94,SUP-001_ISO9001_cert.pdf
+SUP-001,Apex Precision Components,Tier 1,India,IATF 16949:2016,IN-IATF-118822,TUV Rheinland India,2024-02-11,2027-02-10,EXPIRING SOON,80,SUP-001_IATF16949_cert.pdf
+SUP-002,Bharat Fastener Works,Tier 1,India,ISO 9001:2015,IN-9001-551903,Bureau Veritas Certification,2022-09-30,2025-09-29,EXPIRED,-419,SUP-002_ISO9001_cert.pdf
+SUP-003,Shenzhen Yuanhe Electronics,Tier 1,China,ISO 9001:2015,CN-9001-771244,SGS United Kingdom,2024-06-02,2027-06-01,VALID,191,SUP-003_ISO9001_cert.pdf
+SUP-003,Shenzhen Yuanhe Electronics,Tier 1,China,ISO 14001:2015,CN-14001-334517,SGS United Kingdom,2023-11-14,2026-11-13,EXPIRED,-9,SUP-003_ISO14001_cert.pdf
+SUP-004,Mekong Plastics JSC,Tier 2,Vietnam,ISO 9001:2015,VN-9001-209884,Intertek Certification GmbH,2025-01-19,2028-01-18,VALID,422,SUP-004_ISO9001_cert.pdf
+SUP-005,Rheinland Guss GmbH,Tier 1,Germany,ISO 9001:2015,DE-9001-663021,DNV Business Assurance,2023-03-08,2026-03-07,EXPIRED,-260,SUP-005_ISO9001_cert.pdf
+SUP-005,Rheinland Guss GmbH,Tier 1,Germany,IATF 16949:2016,DE-IATF-990412,DNV Business Assurance,2024-09-25,2027-09-24,VALID,306,SUP-005_IATF16949_cert.pdf
+SUP-005,Rheinland Guss GmbH,Tier 1,Germany,ISO 14001:2015,DE-14001-118206,DNV Business Assurance,2024-05-30,2027-05-29,VALID,188,SUP-005_ISO14001_cert.pdf
+SUP-006,Deccan Wire & Cable,Tier 2,India,ISO 9001:2015,IN-9001-772310,Bureau Veritas Certification,2023-12-05,2026-12-04,EXPIRING SOON,12,SUP-006_ISO9001_cert.pdf
+SUP-007,Kunshan SurfaceTech,Tier 2,China,ISO 9001:2015,CN-9001-882145,Intertek Certification GmbH,2022-07-17,2025-07-16,EXPIRED,-494,SUP-007_ISO9001_cert.pdf
+SUP-008,Coimbatore Rubber Co,Tier 1,India,ISO 9001:2015,IN-9001-330998,TUV Rheinland India,2025-02-27,2028-02-26,VALID,461,SUP-008_ISO9001_cert.pdf
+SUP-008,Coimbatore Rubber Co,Tier 1,India,ISO 45001:2018,IN-45001-556120,TUV Rheinland India,2024-10-09,2027-10-08,VALID,320,SUP-008_ISO45001_cert.pdf
+SUP-009,Hanoi Tooling Ltd,Tier 2,Vietnam,ISO 9001:2015,VN-9001-447781,SGS United Kingdom,2023-04-22,2026-04-21,EXPIRED,-215,SUP-009_ISO9001_cert.pdf
+SUP-010,Sundar Metal Finishers,Tier 2,India,ISO 14001:2015,IN-14001-991055,Bureau Veritas Certification,2024-01-30,2027-01-29,EXPIRING SOON,68,SUP-010_ISO14001_cert.pdf
+SUP-011,Pune Bearing Systems,Tier 1,India,ISO 9001:2015,IN-9001-120467,DNV Business Assurance,2024-08-14,2027-08-13,VALID,264,SUP-011_ISO9001_cert.pdf
+SUP-011,Pune Bearing Systems,Tier 1,India,IATF 16949:2016,IN-IATF-773902,DNV Business Assurance,2025-03-11,2028-03-10,VALID,474,SUP-011_IATF16949_cert.pdf
+SUP-012,Guangzhou PackRight,Tier 2,China,ISO 9001:2015,CN-9001-660231,Intertek Certification GmbH,2023-06-19,2026-06-18,EXPIRED,-157,SUP-012_ISO9001_cert.pdf
