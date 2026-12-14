@@ -2,19 +2,35 @@
 
 import glob, json, os
 import pymupdf
+import io
+import pytesseract
+from PIL import Image
+
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+
 
 MAX_CHARS = 1200
+
+
+def ocr_page(page):
+    pix = page.get_pixmap(dpi=300)
+    img = Image.open(io.BytesIO(pix.tobytes("png")))
+    return pytesseract.image_to_string(img)
 
 
 def clean_pages(doc):
     pages = []
     for page in doc:
-        lines = page.get_text().split("\n")
+        text = page.get_text()
+        if len(text.strip()) < 50:
+            text = ocr_page(page)
+        lines = text.split("\n")
         keep = [l for l in lines
                 if not l.startswith("SYNTHETIC DOCUMENT")
                 and not (l.startswith("Page ") and l[5:].strip().isdigit())]
         pages.append("\n".join(keep).strip())
     return pages
+
 
 
 def is_heading(line):
